@@ -1,6 +1,7 @@
 # Hi, I'm Muhammad Eesa Orakzai
 
-**Artificial Intelligence student** building machine learning systems end to end: from
+**BS Artificial Intelligence student at COMSATS University Islamabad**, building machine
+learning systems end to end: from
 research questions and model training to APIs, dashboards and deployment pipelines.
 
 My main interests are **NLP**, **computer vision** and **MLOps**. I especially care about
